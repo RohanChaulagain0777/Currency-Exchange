@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=TASA+Explorer:wght@400..800&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background: linear-gradient(#219ebc 50%, #ffc2d1 50% );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.container{
+    background-color: #e5e5e5;
+    padding: 20px;
+    border-radius: 20px ;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    height: auto;
+    text-align: center;
+}
+.container {
+    width: 90%;
+    max-width: 400px;
+}
+
+
+h1{
+    margin: 10px;
+    font-weight: 600;
+}
+
+.amount{
+    padding: 10px 0;
+}
+
+input{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    text-align: center;
+    outline: none;
+}
+
+.dropdown{
+    display: flex;
+    padding: 10px;
+}
+
+.from, .to{
+    padding: 0px 10px;
+}
+
+.select-container select{
+    padding: 6px;
+    background-color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+img{
+    width: 40px;
+    margin: 10px 10px 0px 10px;
+}
+
+
+#msg{
+    padding: 10px;
+    word-spacing: 5px;
+}
+
+button{
+    padding: 10px 30px;
+    border-radius: 20px;
+    border: none;
+    transition: background 0.3s ease;
+    cursor: pointer;
+    background-color: aquamarine;
+    font-size: 15px;
+}
+
+button:hover{
+    background-color: #ffc2d1;
+}
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    gap: 20px; 
+}
+
